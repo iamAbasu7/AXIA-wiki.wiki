@@ -1,10 +1,3 @@
----
-id: build-guide
-title: AXIA Builders Starter's Guide
-sidebar_label: AXIA Builders Starter's Guide
-slug: ../build-build-with-AXIA
----
-
 AXIA is a blockchain protocol with two goals: providing **shared security** among all connected
 allychains and allowing all connected chains to **interoperate** by using
 [XCM](../learn/learn-cross-consensus.md). With the advent of [PDKs](<build-allychains.md##allychain-development-kit-(PDK)>) like AXIA Substrate and
