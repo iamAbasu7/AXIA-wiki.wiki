@@ -14,7 +14,7 @@ This section of the wiki is divided into the following parts:
 This section is for service providers like wallets or node operators who want to learn how to integrate AXIA into their systems.
 * [Integration Initiation](https://github.com/iamAbasu7/AXIA-wiki/wiki/Integration-Initiation) - The guide to the guide.
 * [AXIA Protocol Information](https://github.com/iamAbasu7/AXIA-wiki/wiki/AXIA-Protocol) - General information and F.A.Q.s about the AXIA protocol, e.g. address formats.
-* [Node Management](https://github.com/iamAbasu7/AXIA-wiki/wiki/Node-Management) - A short overview of the AXIA AXIA client and the most relevant options/flags for infrastructure providers.
+* [Node Management](https://github.com/iamAbasu7/AXIA-wiki/wiki/Node-Management) - A short overview of the AXIA client and the most relevant options/flags for infrastructure providers.
 * [Node Interaction](https://github.com/iamAbasu7/AXIA-wiki/wiki/Node-Interaction) - Learn how to interact with your node via RPC.
 * [Transaction Construction and Signing](https://github.com/iamAbasu7/AXIA-wiki/wiki/Transaction-Construction) - Learn the transaction format for AXIA and how to construct and sign transactions offline.
 
