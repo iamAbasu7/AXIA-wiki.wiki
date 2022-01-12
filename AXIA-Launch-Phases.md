@@ -1,0 +1,1 @@
+The AXIA network has a phased roll-out plan, with important milestones toward decentralization marking each phase. Keep up-to-date with the AXIA's phased roll-out plan at by viewing the roadmap
