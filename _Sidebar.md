@@ -1,7 +1,6 @@
 * # **Learn**
 * [THE-AXIA-SOLUTION](https://github.com/iamAbasu7/AXIA-wiki/wiki/THE-AXIA-SOLUTION)
-* [Cryptography](https://github.com/iamAbasu7/AXIA-wiki/wiki/Cryptography)
-* [AXIACoin](https://github.com/iamAbasu7/AXIA-wiki/wiki/AXIACoin)
+
 * # **Build**
 * [Builder's Guides](https://github.com/iamAbasu7/AXIA-wiki/wiki/Builder's-Guides)
 * ## **Development Guide**
