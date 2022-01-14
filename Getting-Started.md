@@ -1,4 +1,5 @@
 # Getting Started
+In the current construct, money loses value over time. Transfering money is also linear. In most cases when a currency holder transfers from their wallet, it will generate value for the counterparty. However, this is equivalent to having less, as resources are depleted. The ongoing loss of value and reduction in resources enables a double negative impact. 
 AXIA is being launched into the world at a critical inflection point in human history, establishing a much-needed new system of value and utility.The name “AXIA” comes from the ancient Greek word “αξία” which means ‘value’ or ‘worth.’ AXIA uses blockchain technology to evolve beyond traditional standards in the economy and conventional forms of money, modernize commerce and change the economic paradigm by delivering continuous fundamental value back to its global user community through its participatory and unique economic monetary model. 
 
 ## What is AXIA Coin?
@@ -25,7 +26,7 @@ Within AXIA, any form of participation and activity by individuals and businesse
 
 Wealth is becoming more and more concentrated. The hoarding of wealth – and power – is propping up inequalities that modern social movements are fighting to tear down. Though the AXIA Project began long before the SARS-CoV-2 pandemic, this global health crisis is shining a light on social inequities that cost lives. 
 
-In the current construct, money loses value over time. Transfering money is also linear. In most cases when a currency holder transfers from their wallet, it will generate value for the counterparty. However, this is equivalent to having less, as resources are depleted. The ongoing loss of value and reduction in resources enables a double negative impact. 
+
 
 AXIA deviates from this by ensuring that there is value generated from simply participating as well as  being active; in other words, it is not a medium of exchange that loses value or a means to transfer wealth.
 
