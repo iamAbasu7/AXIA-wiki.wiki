@@ -1,15 +1,15 @@
 * # **Learn**
-* [THE-AXIA-SOLUTION](https://github.com/iamAbasu7/AXIA-wiki/wiki/THE-AXIA-SOLUTION)
+* [Getting Started](https://github.com/iamAbasu7/AXIA-wiki/wiki/Getting-Started)
 * ## **Why AXIA?**
-* [Monetary System](https://github.com/iamAbasu7/AXIA-wiki/wiki/Monetary-System)
-* [Fractional Banking](https://github.com/iamAbasu7/AXIA-wiki/wiki/Fractional-Banking)
-* [Inherent Weakness of Fiat Currency](https://github.com/iamAbasu7/AXIA-wiki/wiki/Inherent-Weakness-of-Fiat-Currency)
-* [Flawed System](https://github.com/iamAbasu7/AXIA-wiki/wiki/Flawed-System)
-* [Inflation / Deflation](https://github.com/iamAbasu7/AXIA-wiki/wiki/Inflation-Deflation)
-* [Central Bank Digital Currencies](https://github.com/iamAbasu7/AXIA-wiki/wiki/Central-Bank-Digital-Currencies)
-* [Need for Currency Competition](https://github.com/iamAbasu7/AXIA-wiki/wiki/Need-for-Currency-Competition)
-* [Need for Change](https://github.com/iamAbasu7/AXIA-wiki/wiki/Need-for-Change)
-* [Blockchain Technology](https://github.com/iamAbasu7/AXIA-wiki/wiki/Blockchain-Technology)
+1.  [Monetary System](https://github.com/iamAbasu7/AXIA-wiki/wiki/Monetary-System)
+2.  [Fractional Banking](https://github.com/iamAbasu7/AXIA-wiki/wiki/Fractional-Banking)
+3. [Inherent Weakness of Fiat Currency](https://github.com/iamAbasu7/AXIA-wiki/wiki/Inherent-Weakness-of-Fiat-Currency)
+4. [Flawed System](https://github.com/iamAbasu7/AXIA-wiki/wiki/Flawed-System)
+5. [Inflation / Deflation](https://github.com/iamAbasu7/AXIA-wiki/wiki/Inflation-Deflation)
+6. [Central Bank Digital Currencies](https://github.com/iamAbasu7/AXIA-wiki/wiki/Central-Bank-Digital-Currencies)
+7. [Need for Currency Competition](https://github.com/iamAbasu7/AXIA-wiki/wiki/Need-for-Currency-Competition)
+8. [Need for Change](https://github.com/iamAbasu7/AXIA-wiki/wiki/Need-for-Change)
+9. [Blockchain Technology](https://github.com/iamAbasu7/AXIA-wiki/wiki/Blockchain-Technology)
 
 * # **Build**
 * [Builder's Guides](https://github.com/iamAbasu7/AXIA-wiki/wiki/Builder's-Guides)
