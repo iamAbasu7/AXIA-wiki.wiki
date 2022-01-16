@@ -10,6 +10,7 @@
 7. [Need for Currency Competition](https://github.com/iamAbasu7/AXIA-wiki/wiki/Need-for-Currency-Competition)
 8. [Need for Change](https://github.com/iamAbasu7/AXIA-wiki/wiki/Need-for-Change)
 9. [Blockchain Technology](https://github.com/iamAbasu7/AXIA-wiki/wiki/Blockchain-Technology)
+* ## **[Bitcoin - Not The Answer](https://github.com/iamAbasu7/AXIA-wiki/wiki/Bitcoin---Not-The-Answer)**
 
 * # **Build**
 * [Builder's Guides](https://github.com/iamAbasu7/AXIA-wiki/wiki/Builder's-Guides)
