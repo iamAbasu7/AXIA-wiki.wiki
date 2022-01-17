@@ -1,19 +1,11 @@
-## 1. Network design
+## Network design
 On first generation blockchains, broadcasting of transactions is synchronic. Root of logic is in the peer strategy and not in the protocol itself. Second-generation protocols like Ethereum 2.0 addressed this gap by facilitating the amalgamation of several subprotocols over a single peer connection. This structure, however, also remains quite simple. Therefore, the P2P protocol on these blockchains lacks vital functionalities such as Quality of Service support and many more.
 The AXIA Network stands out for having a design that has several types of participants with different requirements regarding their peer makeup. There are several network avenues where participants communicate specific data formats. Leading to a more structured data overlay supported by a robust protocol. 
 Network participants can broadly be segregated into two sets -  CoreChain and AllyChains each of these having three subsets, validators, nominators and collators. Members of each AllyChain interact among themselves rather than conversing with participants in the other AllyChains. 
 For a well-scaled out multi-chain, the strategy of peer make-up for each class of participant will differ. Collators will need to be continuously in touch with the set of elected validators. Alternatively, they will need to have on-going agreements with a subset of the validators. 
 The CoreChain is the main chain which serves as the communication layer for all AllyChains. This communication layer further facilitates the interoperability between multiple AllyChains with each of them being part of the same CoreChain. There is not an intrinsic requirement for CoreChainfor the CoreChain to support the smart contracts of AllyChains. This is due to the fact that the AllyChains on the AXIA Network have complete freedom and autonomy to enable their own token and token standards as well as the economics as they so choose. This provides an even higher level of decentralization.
 
-## 2. Network key components and features
-### AXIA Client
-AXIA Network client is a distributable open source executable binary for the AXIA network, either to start, connect or communicate between multiple nodes for all the activities which will take place in CoreChain or between CoreChain and AllyChains. It is implemented in RUST and ensures the network is secure and data is accurate. AXIA network and its essence remains fundamental to the following elements:
-### Storage and Peer to Peer communication
-The AXIA network storage is a continuously growing and ever evolving record with its own state updates. Its built out of the key value pair 	mechanism which is highly optimised, efficient and fairly simple to operate upon. While the communication is driven out of the libp2p based modular network stack which allows AXIA network to remain free from runtime and address services without worrying of the location of the communicating nodes.
-### Runtime and Consensus
-One of the obvious strengths of AXIA networks core strength is its the run time which is built using WASM (WebAssembly) and simply gets stored as a wasm binary on the chain storage. It is capable of handling the block processing as well as state transition logic. It being on- the chain storage makes the network capable of becoming forkless in terms of upgrades while it lives on chain as a wasm compiled binary.
-### RPC(Remote Procedure Call)  and Telemetry
-AXIAs RPCs are built over both HTTPs and WSS (WebSockets) that allows developers to not just interact with the Blockchain but to get the running network details out of the telemetry endpoints available all the time.
+
 ## Network Architecture
 ### CoreChain
 The AXIA CoreChain is state-based, where the state maps address to account information, including the balances and a transaction counter. 
