@@ -38,7 +38,7 @@ Whenever coins are purchased directly from the AXIA Capital Bank or elsewhere wi
 
 Any fiat capital or cryptocurrency used to acquire that coin is deposited into the Treasury.   Earnings generated from any of the AXIA platforms, applications or businesses as well as associated partnerships within the ecosystem are also deposited into the AXIA Treasury. The Treasury will have the means to consistently grow as the ecosystem continues to expand thus providing greater support and strength for AXIA Coin. 
 
-# CONTINUOUS ENHANCEMENT OF PURCHASING POWER
+## ENHANCEMENT OF PURCHASING POWER
 Part of the monetary policy of AXIA is to ensure constant enhancement of the purchasing power of AXIA Coin is in place for all participants. 
  
 The unique attributes of the AXIA tokenomics is that they are designed to support an evaluation multiple (market capitalization determined by the market) of the overall value of the AXIA Treasury. The fact that the Treasury will always increase over time while there will be the constant decrease of the Total Supply of AXIA Coin provides not only fundamental value, but the justification and reasoning as to how to determine the value of the AXIA Coin itself. Especially relative to other alternatives whether they be sovereign issued currency or other cryptocurrencies that simply cannot compete with this superior monetary system and economic model. 
