@@ -21,7 +21,9 @@
 * ### **Advanced**
 * [AXIA Applications](https://github.com/iamAbasu7/AXIA-wiki/wiki/AXIA-Applications-(Apps))
 * [AXIA Foundation](https://github.com/iamAbasu7/AXIA-wiki/wiki/AXIA-Foundation)
-* [Benefits]()
+* [AXIA Project Team](https://github.com/iamAbasu7/AXIA-wiki/wiki/AXIA-Project-Team)
+* [Coin Supply and Management](https://github.com/iamAbasu7/AXIA-wiki/wiki/Coin-Supply-And-Management)
+* **Benefits**
    1. [Child Birth Benefit](https://github.com/iamAbasu7/AXIA-wiki/wiki/Child-Birth-Benefit)
    2. [Time Banking](https://github.com/iamAbasu7/AXIA-wiki/wiki/Time-Banking)
    3. [Partnerships](https://github.com/iamAbasu7/AXIA-wiki/wiki/Partnerships)
