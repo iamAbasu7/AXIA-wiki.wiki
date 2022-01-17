@@ -14,7 +14,7 @@
 * ## **[AXIA - The Solution](https://github.com/iamAbasu7/AXIA-wiki/wiki/The-AXIA-Solution)**
 * ###  **Basics**
 * [Architecture](https://github.com/iamAbasu7/AXIA-wiki/wiki/AXIA-Network-Architecture)
-* 
+* [AXC Information](https://github.com/iamAbasu7/AXIA-wiki/wiki/AXC)
 * ### **Allychains**
 * 
 * 
