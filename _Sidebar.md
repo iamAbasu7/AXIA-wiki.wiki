@@ -13,11 +13,12 @@
 * ## **[Bitcoin - Not The Answer](https://github.com/iamAbasu7/AXIA-wiki/wiki/Bitcoin---Not-The-Answer)**
 * ## **[AXIA - The Solution](https://github.com/iamAbasu7/AXIA-wiki/wiki/The-AXIA-Solution)**
 * ###  **Basics**
-* [Architecture](https://github.com/iamAbasu7/AXIA-wiki/wiki/AXIA-Network-Architecture)
-* [AXIA COIN](https://github.com/iamAbasu7/AXIA-wiki/wiki/AXIA-COIN)
-* 
+* [Architecture](https://github.com/iamAbasu7/AXIA-wiki/wiki/Network-Architecture)
+* [Ecosystem](https://github.com/iamAbasu7/AXIA-wiki/wiki/Ecosystem)
+* [AXIA Economy](https://github.com/iamAbasu7/AXIA-wiki/wiki/AXIA-Economy)
+* [Treasury](https://github.com/iamAbasu7/AXIA-wiki/wiki/Treasury)
 * [AXC Information](https://github.com/iamAbasu7/AXIA-wiki/wiki/AXC)
-* 
+* [Staking](https://github.com/iamAbasu7/AXIA-wiki/wiki/Staking)
 * ### **Allychains**
 * 
 * 
