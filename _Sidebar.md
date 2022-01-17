@@ -11,6 +11,7 @@
 8. [Need for Change](https://github.com/iamAbasu7/AXIA-wiki/wiki/Need-for-Change)
 9. [Blockchain Technology](https://github.com/iamAbasu7/AXIA-wiki/wiki/Blockchain-Technology)
 * ## **[Bitcoin - Not The Answer](https://github.com/iamAbasu7/AXIA-wiki/wiki/Bitcoin---Not-The-Answer)**
+* ## **[AXIA - The Solution](https://github.com/iamAbasu7/AXIA-wiki/wiki/The-AXIA-Solution)**
 
 * # **Build**
 * [Builder's Guides](https://github.com/iamAbasu7/AXIA-wiki/wiki/Builder's-Guides)
