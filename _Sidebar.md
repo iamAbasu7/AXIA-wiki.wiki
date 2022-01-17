@@ -23,8 +23,10 @@
 * [AXC Information](https://github.com/iamAbasu7/AXIA-wiki/wiki/AXC)
 * [Staking](https://github.com/iamAbasu7/AXIA-wiki/wiki/Staking)
 * ### **Allychains**
-* 
-* 
+* [Allychain]()
+* [AllyThreads]()
+* [AllyChain and Projects]()
+* [Bridges]()
 * ### **Advanced**
 * [AXIA Applications](https://github.com/iamAbasu7/AXIA-wiki/wiki/AXIA-Applications-(Apps))
 * [AXIA Foundation](https://github.com/iamAbasu7/AXIA-wiki/wiki/AXIA-Foundation)
