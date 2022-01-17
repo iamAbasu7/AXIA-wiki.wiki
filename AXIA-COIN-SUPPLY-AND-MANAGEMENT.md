@@ -14,8 +14,8 @@ The AXIA Coin Burning Smart Contract ensures that coins are burned from the Tota
 2. When an AXIA Coin is placed in a staking pool
 3. At the end of the staking term when an AXIA Coin is released from the pool
 4. When an activity in the ecosystem generates an eligible fee.  For example:  
-* Upon use of an AXIA debit card, the associated transaction fee is generated and the equivalent amount of that fee is burned.  
-* If a user generates fees through the use of an ecosystem app or platform such as AXplorer or AXclusive, then the equivalent amount is burned.
+    * Upon use of an AXIA debit card, the associated transaction fee is generated and the equivalent amount of that fee is burned.  
+    * If a user generates fees through the use of an ecosystem app or platform such as AXplorer or AXclusive, then the equivalent amount is burned.
 5. As earnings are generated from the AXIA Ecosystem applications, platforms and businesses as well as from associated partnerships, a corresponding amount of AXIA coins will be burned based on the USD value being placed into the AXIA Treasury.  
 
 With this structure, AXIA Coins will constantly be burned with virtually every interaction or activity within the ecosystem as the AXIA Treasury can be increasing simultaneously, consistently enhancing value for AXIA Coin holders over time. All this is occurring through the decentralized activity of the AXIA participants. Going forward, additional coin burning trigger events may be added if deemed appropriate. 
