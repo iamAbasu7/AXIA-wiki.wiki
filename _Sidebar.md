@@ -45,6 +45,7 @@
 * ### **Cryptography**
 * [Security and Cryptography](https://github.com/iamAbasu7/AXIA-wiki/wiki/Security-and-Cryptography)
 * [AXIA Keys](https://github.com/iamAbasu7/AXIA-wiki/wiki/AXIA-Keys)
+* ### **[Epilogue](https://github.com/iamAbasu7/AXIA-wiki/wiki/EPILOGUE)**
 
 * # **Build**
 * [Builder's Guides](https://github.com/iamAbasu7/AXIA-wiki/wiki/Builder's-Guides)
