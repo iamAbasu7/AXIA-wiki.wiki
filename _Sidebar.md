@@ -16,6 +16,7 @@
 * [Network Components](https://github.com/iamAbasu7/AXIA-wiki/wiki/Network-Components-and-Features)
 * [Architecture](https://github.com/iamAbasu7/AXIA-wiki/wiki/Network-Architecture)
 * [Ecosystem](https://github.com/iamAbasu7/AXIA-wiki/wiki/Ecosystem)
+* [The AXIA Network](https://github.com/iamAbasu7/AXIA-wiki/wiki/The-AXIA-Network)
 * [AXIA Economy](https://github.com/iamAbasu7/AXIA-wiki/wiki/AXIA-Economy)
 * [Treasury](https://github.com/iamAbasu7/AXIA-wiki/wiki/Treasury)
 * [Transaction Fees](https://github.com/iamAbasu7/AXIA-wiki/wiki/Transaction-Fees)
