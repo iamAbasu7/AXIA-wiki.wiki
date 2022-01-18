@@ -1,5 +1,7 @@
 * # **Learn**
 * [Getting Started](https://github.com/iamAbasu7/AXIA-wiki/wiki/Getting-Started)
+* ## **[The Problem](https://github.com/iamAbasu7/AXIA-wiki/wiki/THE-PROBLEM)**
+* ## **[Bitcoin - Not The Answer](https://github.com/iamAbasu7/AXIA-wiki/wiki/Bitcoin---Not-The-Answer)**
 * ### **Why AXIA?**
 1.  [Monetary System](https://github.com/iamAbasu7/AXIA-wiki/wiki/Monetary-System)
 2.  [Fractional Banking](https://github.com/iamAbasu7/AXIA-wiki/wiki/Fractional-Banking)
@@ -10,7 +12,7 @@
 7. [Need for Currency Competition](https://github.com/iamAbasu7/AXIA-wiki/wiki/Need-for-Currency-Competition)
 8. [Need for Change](https://github.com/iamAbasu7/AXIA-wiki/wiki/Need-for-Change)
 9. [Blockchain Technology](https://github.com/iamAbasu7/AXIA-wiki/wiki/Blockchain-Technology)
-* ## **[Bitcoin - Not The Answer](https://github.com/iamAbasu7/AXIA-wiki/wiki/Bitcoin---Not-The-Answer)**
+
 * ## **[AXIA - The Solution](https://github.com/iamAbasu7/AXIA-wiki/wiki/The-AXIA-Solution)**
 * ###  **Basics**
 * [Network Components](https://github.com/iamAbasu7/AXIA-wiki/wiki/Network-Components-and-Features)
