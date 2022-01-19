@@ -15,11 +15,21 @@ In addition to offering a more efficient and cost effective ability to move thei
 
 
 
-Anyone with a connection to the Internet will have a real-time view of AXIA Coin Circulating Supply, AXIA Coin Total Supply, AXIA Coin Staked Supply, AXIA Coin Burned  Supply, the AXIA Coin Market Capitalization, the net asset value (NAV) of the AXIA Treasury, AXIA Coin price, AXIA Ecosystem Participants along with all network activity, all in real time. 
+### Anyone with a connection to the Internet will have a real-time view of 
+* AXIA Coin Circulating Supply, AXIA Coin Total Supply
+* AXIA Coin Staked Supply, 
+* AXIA Coin Burned  Supply, 
+* AXIA Coin Market Capitalization, 
+* The net asset value (NAV) of the AXIA Treasury, 
+* AXIA Coin price
+* AXIA Ecosystem Participants along with all network activity 
 
+all in real time. 
+
+## Standard Method of Calculating Market Capitalization
 While the Circulating Supply, Total Supply, Staked Supply and Burned Supply may vary at any one time, what is unequivocal, indisputable and immutable is that the Total Supply will never go up, only down. There will never be more coins minted than the Initial Total Supply.
 
-Based on the Tokenomics of AXIA, the Market Capitalization is calculated based on the Market Price x Circulating Supply.
+Based on the Tokenomics of AXIA, the Market Capitalization is calculated based on the **Market Price x Circulating Supply**.
 
 This calculation is the market standard method of calculating Market Capitalization.
 
@@ -31,15 +41,14 @@ The total AXIA Coin exchanged will be determined based on this calculation:
 
 Asset Value/AXIA Coin Market Price = Total AXIA Coin exchanged 
 
-Any asset(s) that are exchanged for AXIA Coins are then transferred into the AXIA Treasury.
+Any asset(s) that are exchanged for AXIA Coins are then transferred into the [AXIA Treasury]().
 
 At the same time an equivalent amount of AXIA Coin is burned, thus increasing the Total Burned Supply.  Additionally should a participant choose to stake AXIA Coin this will increase the Total Staked Supply and raise the Total Burned Supply even more with a commensurate amount of AXIA Coin permanently removed from Total Supply. 
 
 Individuals will be able to easily assess AXIA Coin data relative to alternatives. This is due to the overall transparency of information displayed to the market. It will simplify the capability to make informed decisions in the fraction of the time that it might take to draw conclusions about other projects. The fundamentals will speak for themselves.
+## AXIA aims to remove the speculative nature of cryptocurrencies
 
-AXIA aims to remove the speculative nature of cryptocurrencies by releasing clear-cut, real-time based figures to the world.
-
-AXIA Early Adopter AXIA Coins have been pre-committed to founding team members, strategic advisors and project funding participants prior to the AXIA Network Launch. AXIA is a project that is supported by a diverse international team that has professionalhas diverse professional backgrounds and experience in:such as: application development, blockchain and software engineering, finance, and marketing. AXIA is a self-funded project from the contributions of the early adopters. The funds contributed by early participants have been utilized to develop the network and the ever expanding AXIA Ecosystem consisting of applications and platforms available today and into the future. AXIA Coins from this pool will also be used for the upgrades, maintenance, administration and development of existing and new use cases, services and applications along with the implementation of the strategic partnerships and awareness campaigns that will assist to ensure the widespread adoption of the AXIA Network and AXIA Coin. AXIA will continue to promote a participatory inclusionary model inviting new participants to assist with new developments and the strategic direction of the overall AXIA Network.
+AXIA Early Adopter AXIA Coins have been pre-committed to founding team members, strategic advisors and project funding participants prior to the AXIA Network Launch. AXIA aims to remove the speculative nature of cryptocurrencies by releasing clear-cut, real-time based figures to the world. AXIA is a project that is supported by a diverse international team that has professionalhas diverse professional backgrounds and experience in:such as: application development, blockchain and software engineering, finance, and marketing. AXIA is a self-funded project from the contributions of the early adopters. The funds contributed by early participants have been utilized to develop the network and the ever expanding AXIA Ecosystem consisting of applications and platforms available today and into the future. AXIA Coins from this pool will also be used for the upgrades, maintenance, administration and development of existing and new use cases, services and applications along with the implementation of the strategic partnerships and awareness campaigns that will assist to ensure the widespread adoption of the AXIA Network and AXIA Coin. AXIA will continue to promote a participatory inclusionary model inviting new participants to assist with new developments and the strategic direction of the overall AXIA Network.
 
 The early adopters also ensured that any new participant is entering into a fully built and functioning network and ecosystem of ready to use applications for the advantage of everyone. Therefore, each new participant entering the AXIA Network will immediately work within the decentralized hyper-deflationary economic model that creates value for themselves and others.    
 
