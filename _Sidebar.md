@@ -1,7 +1,7 @@
 * # **Learn**
 * [Getting Started](https://github.com/iamAbasu7/AXIA-wiki/wiki/Getting-Started)
 * ## **[The Problem](https://github.com/iamAbasu7/AXIA-wiki/wiki/THE-PROBLEM)**
-* ## **[Bitcoin - Not The Answer](https://github.com/iamAbasu7/AXIA-wiki/wiki/Bitcoin---Not-The-Answer)**
+* ## **[Bitcoin - Not The Answer](https://github.com/iamAbasu7/AXIA-wiki/wiki/Bitcoin--Not-The-Answer)**
 * ### **Why AXIA?**
 1.  [Monetary System](https://github.com/iamAbasu7/AXIA-wiki/wiki/Monetary-System)
 2.  [Fractional Banking](https://github.com/iamAbasu7/AXIA-wiki/wiki/Fractional-Banking)
