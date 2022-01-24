@@ -1,4 +1,5 @@
-## Install Rust & Dependencies
+## How to setup the AXIA peer node in your system: 
+### Install Rust & Dependencies
 ```bash
 sudo apt-get update 
 
@@ -14,7 +15,7 @@ source $HOME/.cargo/env
 
 rm -f /tmp/rustup.sh
 ```
-## Download Binary & TestNet Specs
+### Download Binary & TestNet Specs
 ```bash
 RELEASE_URL="https://releases.axiacoin.network/stable/axia"
 
@@ -22,8 +23,8 @@ wget -c ${RELEASE_URL} ; chmod +x ./axia
 
 wget -c https://releases.axiacoin.network/stable/testnet.raw.json -O ${HOME}/.testnet.raw.json
 ```
-## Running TestNet Chain (Exact Replica of Upcoming MainNet)
+### Running TestNet Chain (Exact Replica of Upcoming MainNet)
 ```bash
 ./axia --chain ${HOME}/.testnet.raw.json --name "Your Node Name"
 ```
-
+![axia.png](https://github.com/iamAbasu7/AXIA-wiki/blob/master/axia.png)
