@@ -1,0 +1,29 @@
+## Install Rust & Dependencies
+```bash
+sudo apt-get update 
+
+sudo apt-get install -y git clang curl libssl-dev llvm libudev-dev expect net-tools wget librust-openssl-dev python3-dev python3 python3-pip
+
+curl -sSLk https://sh.rustup.rs -o /tmp/rustup.sh
+
+chmod +x /tmp/rustup.sh
+
+/tmp/rustup.sh   # Press 1
+
+source $HOME/.cargo/env
+
+rm -f /tmp/rustup.sh
+```
+## Download Binary & TestNet Specs
+```bash
+RELEASE_URL="https://releases.axiacoin.network/stable/axia"
+
+wget -c ${RELEASE_URL} ; chmod +x ./axia
+
+wget -c https://releases.axiacoin.network/stable/testnet.raw.json -O ${HOME}/.testnet.raw.json
+```
+## Running TestNet Chain (Exact Replica of Upcoming MainNet)
+```bash
+./axia --chain ${HOME}/.testnet.raw.json --name "Your Node Name"
+```
+
