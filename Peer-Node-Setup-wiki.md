@@ -28,3 +28,5 @@ wget -c https://releases.axiacoin.network/stable/testnet.raw.json -O ${HOME}/.te
 ./axia --chain ${HOME}/.testnet.raw.json --name "Your Node Name"
 ```
 ![axia.png](https://github.com/iamAbasu7/AXIA-wiki/blob/master/axia.png)
+
+### You can then check your node on telemetry URL or play with RPC/WSS switches for local API's
