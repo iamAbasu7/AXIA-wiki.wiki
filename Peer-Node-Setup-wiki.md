@@ -29,4 +29,4 @@ wget -c https://releases.axiacoin.network/stable/testnet.raw.json -O ${HOME}/.te
 ```
 ![axia.png](https://github.com/iamAbasu7/AXIA-wiki/blob/master/axia.png)
 
-### You can then check your node on telemetry URL or play with RPC/WSS switches for local API's
+### You can then check your node on [telemetry](https://github.com/iamAbasu7/AXIA-wiki/wiki/Telemetry-wiki) URL or play with RPC/WSS switches for local API's
