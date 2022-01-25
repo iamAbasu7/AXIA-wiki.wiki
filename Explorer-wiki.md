@@ -25,6 +25,7 @@ The account name is arbitrary and for your use only. It is not stored on the blo
 The password will be used to encrypt this account's information. You will need to re-enter it when using the account for any kind of outgoing transaction or when using it to cryptographically sign a message.
 
 Note that this password does NOT protect your seed phrase. If someone knows the twelve words in your mnemonic seed, they still have control over your account even if they do not know the password.
+![name password](https://github.com/iamAbasu7/AXIA-wiki/blob/master/name_pw.png)
 
 
 ### Create and Back-Up Account
