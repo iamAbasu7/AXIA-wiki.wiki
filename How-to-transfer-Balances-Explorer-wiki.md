@@ -25,8 +25,11 @@ Now a modal window will appear on the page. The modal asks you to enter 3 inputs
 
 The "existential deposit" box shows you the **minimum amount of funds you must keep in the account
 for it to remain active.**
-![transfer](../assets/transfer-2.png)
+![bal_transfer](https://github.com/iamAbasu7/AXIA-wiki/blob/master/transfer_bal.png)
 
 After setting your inputs correctly, click the "Make Transfer" button and confirm. Once the transfer
 is included in a block you will see a green notification in the top-right corner of your screen.
+![qued](https://github.com/iamAbasu7/AXIA-wiki/blob/master/authorize_trans.png)
+After that you have to give the password of your account to authorize the transaction. Then click on "Sign and Submit". Within few second the amount will be transferred from your account to another account.
 
+![final](https://github.com/iamAbasu7/AXIA-wiki/blob/master/transfer4.png)
