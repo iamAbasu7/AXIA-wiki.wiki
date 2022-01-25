@@ -1,4 +1,6 @@
-## How to setup the AXIA peer node in your system: 
+## How to setup the AXIA peer node in your Linux system: 
+### System Requirements :
+`Ubuntu 16.04 or higher versions`
 ### Install Rust & Dependencies
 ```bash
 sudo apt-get update 
