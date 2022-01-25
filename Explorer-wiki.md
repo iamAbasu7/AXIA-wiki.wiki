@@ -15,7 +15,16 @@ Accounts tab. It is located in the navigation bar at the top of your screen.
 Click on the "Add Account" button.
 ![add_acc](https://github.com/iamAbasu7/AXIA-wiki/blob/master/add_account.png)
 
- The explorer will then use system randomness to make a new seed for you and display it to you in the form of twelve words.
+The explorer will then use system randomness to make a new seed for you and display it to you in the form of twelve words.
+![mnemonic](https://github.com/iamAbasu7/AXIA-wiki/blob/master/mnemonic.png)
+
+### Name Account​
+The account name is arbitrary and for your use only. It is not stored on the blockchain and will not be visible to other users who look at your address via a block explorer. If you're juggling multiple accounts, it helps to make this as descriptive and detailed as needed.
+
+### Enter Password​
+The password will be used to encrypt this account's information. You will need to re-enter it when using the account for any kind of outgoing transaction or when using it to cryptographically sign a message.
+
+Note that this password does NOT protect your seed phrase. If someone knows the twelve words in your mnemonic seed, they still have control over your account even if they do not know the password.
 
 
 ### Create and Back-Up Account
