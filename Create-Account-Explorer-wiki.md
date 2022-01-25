@@ -31,7 +31,7 @@ Note that this password does NOT protect your seed phrase. If someone knows the 
 ### Create and Back-Up Account
 
 Click “Save” and your account will be created. It will also generate a
-[backup JSON file](#storing-your-accounts-json-file) that you should safely store, ideally on a USB
+backup JSON file that you should safely store, ideally on a USB
 off the computer you're using. You should not store it in cloud storage, email it to yourself, etc.
 
 You can use this backup file to restore your account. This backup file is not readable unless it is
@@ -39,4 +39,4 @@ decrypted with the password.
 ![seed](https://github.com/iamAbasu7/AXIA-wiki/blob/master/seed.png)
 
 Your account will be successfully created and added in the Accounts list.
-
+![test_acc](https://github.com/iamAbasu7/AXIA-wiki/blob/master/test_acc.png)
