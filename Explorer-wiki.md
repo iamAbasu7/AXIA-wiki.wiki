@@ -1,9 +1,9 @@
 ### Go to AXIA-JS Apps
 
-Navigate to [AXIA-JS Apps](https://AXIA.js.org/apps) and click on "Accounts" underneath the
+Navigate to [AXIA-JS Apps](https://apps.test.axiacoin.network/?rpc=wss%3A%2F%2Fwss.test.axiacoin.network#/accounts) and click on "Accounts" underneath the
 Accounts tab. It is located in the navigation bar at the top of your screen.
 
-![pjs-01](../assets/accounts/AXIA_js_01.png)
+![pjs-01](https://github.com/iamAbasu7/AXIA-wiki/blob/master/create_account.png)
 
 > To create an account on a different network than AXIA, you'll need to click on the network
 > selection in the top left corner of the navigation menu. A pop-up sidebar will appear listing
@@ -12,9 +12,10 @@ Accounts tab. It is located in the navigation bar at the top of your screen.
 
 ### Start Account Generation
 
-Click on the "Add Account" button. You should see a pop-up similar to the process encountered when
-using the [AXIA JS Extension method](#AXIAjs-browser-plugin) above. Follow the same
-instructions and remember to [store your seed safely](#storing-your-key-safely)!
+Click on the "Add Account" button.
+
+ The explorer will then use system randomness to make a new seed for you and display it to you in the form of twelve words.
+
 
 ### Create and Back-Up Account
 
