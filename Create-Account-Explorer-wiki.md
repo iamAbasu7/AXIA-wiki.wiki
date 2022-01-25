@@ -36,3 +36,4 @@ off the computer you're using. You should not store it in cloud storage, email i
 
 You can use this backup file to restore your account. This backup file is not readable unless it is
 decrypted with the password.
+![seed](https://github.com/iamAbasu7/AXIA-wiki/blob/master/seed.png)
