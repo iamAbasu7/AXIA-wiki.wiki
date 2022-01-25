@@ -13,6 +13,7 @@ Accounts tab. It is located in the navigation bar at the top of your screen.
 ### Start Account Generation
 
 Click on the "Add Account" button.
+![add_acc](https://github.com/iamAbasu7/AXIA-wiki/blob/master/add_account.png)
 
  The explorer will then use system randomness to make a new seed for you and display it to you in the form of twelve words.
 
