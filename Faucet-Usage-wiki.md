@@ -20,5 +20,4 @@ In order to test the **!drip** command - a user needs to install the AXwallet ap
 ### Production Demo
 
 Currently we have a working test/demo chat with the bot setup, where you can play with the bot.
-
-In order to be able to play with the bot in this group chat - ask me to add you as a member by providing your AXchat user email address.
+![AXchat](https://github.com/iamAbasu7/AXIA-wiki/blob/master/MicrosoftTeams-image%20(3).png)
