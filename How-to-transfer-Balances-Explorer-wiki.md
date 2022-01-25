@@ -15,7 +15,7 @@ Let's begin by opening [AXIA-JS Apps](https://apps.test.axiacoin.network/?rpc=ws
 
 Click on the "Transfer" tab in the "Accounts" dropdown.
 
-![transfer](../assets/transfer-1.png)
+![transfer](https://github.com/iamAbasu7/AXIA-wiki/blob/master/transfer.png)
 
 Now a modal window will appear on the page. The modal asks you to enter 3 inputs:
 
@@ -24,8 +24,7 @@ Now a modal window will appear on the page. The modal asks you to enter 3 inputs
 - "amount": The amount of tokens you will transfer.
 
 The "existential deposit" box shows you the **minimum amount of funds you must keep in the account
-for it to remain active.** See the [existential deposit][] section for more information.
-
+for it to remain active.**
 ![transfer](../assets/transfer-2.png)
 
 After setting your inputs correctly, click the "Make Transfer" button and confirm. Once the transfer
