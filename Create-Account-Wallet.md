@@ -7,6 +7,8 @@ Here you can see two options
 * Create Account
 * Import Account
 
+### Create Account
+
 In order to create a new account you can click on the `Create Account` button.
 
 ![2](https://github.com/iamAbasu7/AXIA-wiki/blob/master/Wallet1.png)
@@ -30,6 +32,8 @@ Now you have to give the Name and Password of the account.
 Your account will be added in the AXwallet application.
 
 ![7](https://github.com/iamAbasu7/AXIA-wiki/blob/master/wallet11.png)
+
+## Import Account
 
 In order to Import an existing account click on the `Import Account` button.
 
