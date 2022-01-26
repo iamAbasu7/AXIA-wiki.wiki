@@ -21,5 +21,5 @@ The AXwallet can also be used to empower people to develop income for themselves
 
 All activity taking place in the AXwallet within the AXIA Ecosystem can be settled instantaneously, and completed in a more cost-efficient manner than if conducted outside the AXIA Network. Moreover, there is the simultaneous added advantage that this activity will direct value back to strengthening AXIA Coin itself through the mechanism of coin burning leading to the reduction in Total Supply.
 
-* [How to Create an Account]()
+* [How to Create an Account](https://github.com/iamAbasu7/AXIA-wiki/wiki/Create-Account-Wallet)
 * [How to Transfer Balance](https://github.com/iamAbasu7/AXIA-wiki/wiki/Balance-Transfer)
