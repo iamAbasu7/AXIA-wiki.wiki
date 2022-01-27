@@ -1,6 +1,10 @@
 ## How to setup the AXIA peer node in your Linux system: 
 ### System Requirements :
-`Ubuntu 16.04 or higher versions`
+* For this guide we will be using `Linux Mint 20.1 Cinnamon` but the instructions should be similar for `Ubuntu 16.04` or higher versions.
+* CPU- Intel Core i5-7200U CPU @ 2.50GHz x 2
+* Storage- 1 TB
+* Memory- 8 GB
+
 ### Install Rust & Dependencies
 ```bash
 sudo apt-get update 
