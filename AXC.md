@@ -41,7 +41,7 @@ The total AXIA Coin exchanged will be determined based on this calculation:
 
 Asset Value/AXIA Coin Market Price = Total AXIA Coin exchanged 
 
-Any asset(s) that are exchanged for AXIA Coins are then transferred into the [AXIA Treasury]().
+Any asset(s) that are exchanged for AXIA Coins are then transferred into the AXIA Treasury.
 
 At the same time an equivalent amount of AXIA Coin is burned, thus increasing the Total Burned Supply.  Additionally should a participant choose to stake AXIA Coin this will increase the Total Staked Supply and raise the Total Burned Supply even more with a commensurate amount of AXIA Coin permanently removed from Total Supply. 
 
