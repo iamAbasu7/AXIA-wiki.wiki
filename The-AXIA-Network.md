@@ -30,6 +30,12 @@ A cycle is a time span during which there is a set of Validators actively partic
 Nominators are incentivized to select multiple Validators rather than concentrating all of their votes on just a small number of Validators. This offers the benefit of a true level of decentralization. The process in which elections take place is also quite dynamic, which assists in the network adapting should there be an instance where a Validator discontinuous or is removed for not meeting the obligations to the Network.
 To ensure there is always fairness on the AXIA Network, should there ever be an instance that a Validator is removed there will be no need for the Nominator to change their vote as this will be done automatically.  
 
+### MINIMIZATION OF LATENCY
+As the Validators are selected to verify the AXchain transactions are randomly chosen as part of the basic consensus protocol, the validation and block level details change with each new block that is written. When disparate nodes need to exchange data, this may create a problem. The dApp or blockchain architect primarily relies upon appropriately distributed peer nodes to evaluate worst case latencies as the network size grows. Otherwise, longer block times have to be introduced to pave the way for the necessary connection negotiation so that a peer set reflecting the current communication needs takes shape. However, this does not solve the current latency issue to the extent needed.
+Long block times render a network useless. Forcing uninterested nodes to forward data also results in the creation of substantial wastage of bandwidth. 
+The architect may combine both directions to arrive at a solution. Minimization of latency will help reduce the volatility of these Validator sets. Placing tabs on the amount of peer churn and providing for the partial predictability of AXChain sets can help keep latency at the minimum possible level at all times.
+
+
 ## Network key components and features
 
 ### AXIA Network Client
